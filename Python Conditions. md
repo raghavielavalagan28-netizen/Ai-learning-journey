@@ -1,0 +1,24 @@
+Python Conditional Statements
+
+Types
+
+1. if
+2. elif
+3. else
+
+Definition
+
+Conditional statements help a program make decisions based on conditions.
+
+Example
+
+marks = 80
+
+if marks >= 50:
+    print("Pass")
+else:
+    print("Fail")
+
+Learning Progress
+
+Day 9 - Python Conditional Statements.
