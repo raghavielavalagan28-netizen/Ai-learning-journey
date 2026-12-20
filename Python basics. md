@@ -1,0 +1,28 @@
+Python Basics
+
+What is Python?
+
+Python is a beginner-friendly programming language used in AI, Machine Learning and Data Science.
+
+Variables
+
+Variables are used to store values.
+
+Example:
+
+name = "Rags"
+age = 18
+print(name)
+print(age)
+
+Output
+
+The "print()" function displays output.
+
+Example:
+
+print("Hello, World!")
+
+Learning Progress
+
+Day 6 - Introduction to Python.
