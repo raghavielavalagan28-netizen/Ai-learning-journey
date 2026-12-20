@@ -1,0 +1,17 @@
+# Git Basics
+
+## What is Git?
+Git is a version control system used to track changes in files.
+
+## 10 Basic Git Commands
+
+1. git init - Initialize a repository.
+2. git clone - Copy a repository.
+3. git status - Check file status.
+4. git add - Stage changes.
+5. git commit - Save changes.
+6. git push - Upload changes.
+7. git pull - Download updates.
+8. git log - View commit history.
+9. git branch - Manage branches.
+10. git switch - Switch branches.
